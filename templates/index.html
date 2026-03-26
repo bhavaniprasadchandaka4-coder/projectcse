@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Performance Predictor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Performance Prediction</h2>
+
+    <form action="/predict" method="POST">
+        <input type="number" name="aat" placeholder="AAT Score" required>
+        <input type="number" name="gat" placeholder="GAT Score" required>
+        <input type="number" name="math" placeholder="Math Marks" required>
+        <input type="number" name="english" placeholder="English Marks" required>
+        <input type="number" name="cs" placeholder="CS Marks" required>
+
+        <button type="submit">Predict</button>
+    </form>
+</div>
+
+</body>
+</html>

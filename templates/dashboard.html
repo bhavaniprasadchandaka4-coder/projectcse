@@ -1,0 +1,20 @@
+<h2>Dashboard</h2>
+
+<a href="/predict_page">Predict</a> |
+<a href="/graph">Graph</a> |
+<a href="/report">Download Report</a>
+
+<table border="1">
+<tr>
+<th>ID</th><th>AAT</th><th>GAT</th><th>GPA</th>
+</tr>
+
+{% for row in data %}
+<tr>
+<td>{{row[0]}}</td>
+<td>{{row[1]}}</td>
+<td>{{row[2]}}</td>
+<td>{{row[6]}}</td>
+</tr>
+{% endfor %}
+</table>
